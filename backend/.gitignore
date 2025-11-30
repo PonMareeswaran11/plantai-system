@@ -1,0 +1,37 @@
+# Python Virtual Environment
+venv/
+env/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environment Variables
+.env
+.env.local
+
+# ML Models (too large for GitHub)
+models/*.pth
+models/*.pt
+models/*.h5
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MongoDB
+*.mongodb
+
+# Test files
+test_*.py
